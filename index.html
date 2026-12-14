@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ledger</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>ledger</h1>
+  <div id="balance">
+    <div class="cell"><span>in</span><b id="in">0</b></div>
+    <div class="cell"><span>out</span><b id="out">0</b></div>
+    <div class="cell"><span>net</span><b id="net">0</b></div>
+  </div>
+</header>
+<form id="add">
+  <input name="note" placeholder="what" required>
+  <input name="amount" type="number" step="0.01" placeholder="amount" required>
+  <select name="kind">
+    <option value="in">in</option>
+    <option value="out" selected>out</option>
+  </select>
+  <button>add</button>
+</form>
+<ul id="list"></ul>
+<footer><button id="clear">clear all</button><button id="export">export csv</button></footer>
+<script src="script.js"></script>
+</body>
+</html>
